@@ -1,0 +1,29 @@
+{
+  "$schema": "./node_modules/@effect/tsgo/schema.json",
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,
+    "noUncheckedIndexedAccess": true,
+    "strictNullChecks": true,
+    "exactOptionalPropertyTypes": true,
+    "noEmit": true,
+    "rootDir": "src",
+    "outDir": "dist",
+    "plugins": [
+      {
+        "name": "@effect/language-service",
+        "diagnosticSeverity": {},
+      },
+    ],
+  },
+  "include": ["src/**/*"],
+}
