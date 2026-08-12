@@ -60,7 +60,7 @@ const retry =
   };
 
 const retryDual: {
-  <A>(maxAttempts: number): (self: Computation<A>) => Computation<A>;
+  (maxAttempts: number): <A>(self: Computation<A>) => Computation<A>;
   <A>(self: Computation<A>, maxAttempts: number): Computation<A>;
 } = dual(2, <A>(self: Computation<A>, maxAttempts: number): Computation<A> => {
   return () => {
@@ -90,9 +90,9 @@ const catchAll =
   };
 
 const catchAllDual: {
-  <A, B>(
+  <B>(
     handler: (error: unknown) => B,
-  ): (self: Computation<A>) => Computation<A | B>;
+  ): <A>(self: Computation<A>) => Computation<A | B>;
   <A, B>(
     self: Computation<A>,
     handler: (error: unknown) => B,
